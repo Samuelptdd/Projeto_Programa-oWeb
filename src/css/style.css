@@ -255,6 +255,22 @@ main {
     transition: transform 0.3s ease;
 }
 
+/*Estilização do titulo da musica*/
+.music_title {
+    margin-top: 1.5rem;
+    color: white;
+    font-size: 1rem;
+    font-family: 'Georgia', Serif;
+    text-align: center;
+}
+.music_image.is_hidden {
+    visibility: hidden;
+}
+#music_1_art,
+#music_3_art {
+    cursor: pointer;
+}
+
 /* Pagina Register */
 
 #register_section {
@@ -313,6 +329,19 @@ main {
     cursor: pointer;
 }
 
+.form_message {
+    width: 80%;
+    min-height: 1.2rem;
+    margin-top: 0.8rem;
+    font-size: 0.85rem;
+    font-family: 'Verdana', sans-serif;
+    text-align: center;
+    color: white;
+}
+.form_message.success { color: #b9f6ca; }
+.form_message.error { color: #ffcdd2; }
+.form_button:disabled { opacity: 0.6; cursor: not-allowed; }
+
 /* Pagina Gallery */
 
 #gallery_section {
@@ -362,6 +391,29 @@ main {
 .gallery_button:hover {
     transform: scale(1.5);
     transition: transform 0.3s ease;
+}
+
+.gallery_image {
+    object-fit: cover;
+}
+.gallery_image.is_hidden {
+    display: none;
+}
+.gallery_message {
+    margin-top: 1.5rem;
+    color: white;
+    font-size: 1rem;
+    font-family: 'Georgia', Serif;
+    text-align: center;
+}
+.gallery_button:disabled,
+.music_button:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+.gallery_button:disabled:hover,
+.music_button:disabled:hover {
+    transform: none;
 }
 
 /* contacts page */

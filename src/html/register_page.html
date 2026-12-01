@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/style.css" type="text/css">
     <title>Register</title>
 </head>
+<script src="../js/register.js"></script>
 <body>
 
     <!-- Cabeçalho padrão do site -->
@@ -37,14 +38,15 @@
         <section id="register_section">
             <h1 id="register_header">Register!</h1>
             <div id="register_form_container">
-                <form id="form_container" action="../../src/register.php" method="POST"> <!-- arquivo .php ficticio-->
-                    <input id="name_input" class="form_input" type="text" name="name" placeholder="Name" required>
+                <form id="form_container" method="post">
+                    <input id="name_input" class="form_input" type="text" name="name" placeholder="Name" minlength="2" maxlength="100" autocomplete="name" required>
                     <br>
-                    <input id="email_input" class="form_input" type="email" name="email" placeholder="Email" required>
+                    <input id="email_input" class="form_input" type="email" name="email" placeholder="Email" maxlength="254" autocomplete="email" required>
                     <br>
-                    <input id="cpf_input" class="form_input" type="text" name="cpf" placeholder="CPF" required>
+                    <input id="cpf_input" class="form_input" type="text" name="cpf" placeholder="CPF" inputmode="numeric" maxlength="14" autocomplete="off" required>
                     <br>
                     <button id="register_button" class="form_button" type="submit">Submit</button>
+                    <p id="form_message" class="form_message" role="status" aria-live="polite"></p>
                 </form>
             </div>
         </section>

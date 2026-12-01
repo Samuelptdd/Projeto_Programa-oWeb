@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="../css/style.css" type="text/css">
     <title>Music</title>
 </head>
-
+<script src="../js/music.js"></script>
 <body>
 
     <!-- Cabeçalho padrão do site -->
@@ -48,11 +48,9 @@
                     <img id="skip_forward_img" src="../../assets/images/skip-forward.png" alt="Skip forward" class="music_button_image">
                 </button>
             </div>
+            <p id="music_title" class="music_title"></p>
             <div id="audio_container">
-                <audio id="audio-player" controls>
-                    <source id="audio-source" src="../../assets/music/musica_teste.mpeg" type="audio/mpeg">
-                    Your browser does not support the audio element.
-                </audio>
+                <audio id="audio-player" controls></audio>
             </div>
         </section>
 
